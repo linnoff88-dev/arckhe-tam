@@ -30,7 +30,7 @@ O Sistema TAM é uma plataforma integrada de telemedicina móvel que visa democr
 
 ### 2.1 Arquitetura Geral
 ```
-TAM/
+arckhe-tam/
 ├── src/
 │   ├── frontend/              # Aplicaçêo React (10 arquivos)
 │   │   ├── components/        # Componentes reutilizáveis (2 arquivos)
